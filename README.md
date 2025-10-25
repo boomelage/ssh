@@ -1,5 +1,5 @@
 
-# Setting Up GitHub SSH Keys on Linux
+# Setting Up GitHub SSH Keys in the CLI
 
 This guide explains how to generate and add SSH keys for GitHub authentication.
 
